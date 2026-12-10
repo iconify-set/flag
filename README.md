@@ -47,12 +47,12 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `flag` |
-| Icons | 542 |
+| Icons | 556 |
 | Deprecated icons | 0 (hidden by Iconify, still rendered) |
 | Author | [Panayiotis Lipiridis](https://github.com/lipis/flag-icons) |
 | License | [MIT](https://github.com/lipis/flag-icons/blob/main/LICENSE) (`MIT`) |
 | Category | Flags |
-| Upstream version | 7.6.0 |
+| Upstream version | 7.8.0 |
 | Colors | Multicolor (fixed palette) |
 | Tags | Uses Stroke |
 

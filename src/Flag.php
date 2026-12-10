@@ -34,6 +34,12 @@ enum Flag: string
     /** @see https://icones.js.org/collection/flag?icon=flag:af-4x3 */
     case Af_4x3 = 'flag:af-4x3';
 
+    /** @see https://icones.js.org/collection/flag?icon=flag:afu-1x1 */
+    case Afu_1x1 = 'flag:afu-1x1';
+
+    /** @see https://icones.js.org/collection/flag?icon=flag:afu-4x3 */
+    case Afu_4x3 = 'flag:afu-4x3';
+
     /** @see https://icones.js.org/collection/flag?icon=flag:ag-1x1 */
     case Ag_1x1 = 'flag:ag-1x1';
 
@@ -207,6 +213,18 @@ enum Flag: string
 
     /** @see https://icones.js.org/collection/flag?icon=flag:bq-4x3 */
     case Bq_4x3 = 'flag:bq-4x3';
+
+    /** @see https://icones.js.org/collection/flag?icon=flag:bq-bo-1x1 */
+    case BqBo_1x1 = 'flag:bq-bo-1x1';
+
+    /** @see https://icones.js.org/collection/flag?icon=flag:bq-bo-4x3 */
+    case BqBo_4x3 = 'flag:bq-bo-4x3';
+
+    /** @see https://icones.js.org/collection/flag?icon=flag:bq-se-1x1 */
+    case BqSe_1x1 = 'flag:bq-se-1x1';
+
+    /** @see https://icones.js.org/collection/flag?icon=flag:bq-se-4x3 */
+    case BqSe_4x3 = 'flag:bq-se-4x3';
 
     /** @see https://icones.js.org/collection/flag?icon=flag:br-1x1 */
     case Br_1x1 = 'flag:br-1x1';
@@ -754,6 +772,12 @@ enum Flag: string
     /** @see https://icones.js.org/collection/flag?icon=flag:iq-4x3 */
     case Iq_4x3 = 'flag:iq-4x3';
 
+    /** @see https://icones.js.org/collection/flag?icon=flag:iq-kr-1x1 */
+    case IqKr_1x1 = 'flag:iq-kr-1x1';
+
+    /** @see https://icones.js.org/collection/flag?icon=flag:iq-kr-4x3 */
+    case IqKr_4x3 = 'flag:iq-kr-4x3';
+
     /** @see https://icones.js.org/collection/flag?icon=flag:ir-1x1 */
     case Ir_1x1 = 'flag:ir-1x1';
 
@@ -1072,6 +1096,12 @@ enum Flag: string
     /** @see https://icones.js.org/collection/flag?icon=flag:na-4x3 */
     case Na_4x3 = 'flag:na-4x3';
 
+    /** @see https://icones.js.org/collection/flag?icon=flag:nato-1x1 */
+    case Nato_1x1 = 'flag:nato-1x1';
+
+    /** @see https://icones.js.org/collection/flag?icon=flag:nato-4x3 */
+    case Nato_4x3 = 'flag:nato-4x3';
+
     /** @see https://icones.js.org/collection/flag?icon=flag:nc-1x1 */
     case Nc_1x1 = 'flag:nc-1x1';
 
@@ -1218,6 +1248,18 @@ enum Flag: string
 
     /** @see https://icones.js.org/collection/flag?icon=flag:pt-1x1 */
     case Pt_1x1 = 'flag:pt-1x1';
+
+    /** @see https://icones.js.org/collection/flag?icon=flag:pt-20-1x1 */
+    case Pt_20_1x1 = 'flag:pt-20-1x1';
+
+    /** @see https://icones.js.org/collection/flag?icon=flag:pt-20-4x3 */
+    case Pt_20_4x3 = 'flag:pt-20-4x3';
+
+    /** @see https://icones.js.org/collection/flag?icon=flag:pt-30-1x1 */
+    case Pt_30_1x1 = 'flag:pt-30-1x1';
+
+    /** @see https://icones.js.org/collection/flag?icon=flag:pt-30-4x3 */
+    case Pt_30_4x3 = 'flag:pt-30-4x3';
 
     /** @see https://icones.js.org/collection/flag?icon=flag:pt-4x3 */
     case Pt_4x3 = 'flag:pt-4x3';
