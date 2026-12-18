@@ -15,6 +15,8 @@ composer require iconify-set/flag
 
 ## Usage
 
+This package ties in seamlessly with the [Laravel Iconify API](https://github.com/abetwothree/laravel-iconify-api) for rendering icons in a Laravel application. However, this package also works standalone for your personal use as needed.
+
 Each icon is a case of the string-backed `IconifySet\Flag` enum. The case value is the full Iconify icon name.
 
 ```php
@@ -52,7 +54,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | Author | [Panayiotis Lipiridis](https://github.com/lipis/flag-icons) |
 | License | [MIT](https://github.com/lipis/flag-icons/blob/main/LICENSE) (`MIT`) |
 | Category | Flags |
-| Upstream version | 7.8.0 |
+| Upstream version | 7.9.0 |
 | Colors | Multicolor (fixed palette) |
 | Tags | Uses Stroke |
 
