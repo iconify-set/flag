@@ -54,9 +54,8 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | Author | [Panayiotis Lipiridis](https://github.com/lipis/flag-icons) |
 | License | [MIT](https://github.com/lipis/flag-icons/blob/main/LICENSE) (`MIT`) |
 | Category | Flags |
-| Upstream version | 7.9.0 |
+| Upstream version | 7.10.0 |
 | Colors | Multicolor (fixed palette) |
-| Tags | Uses Stroke |
 
 ## Included files
 
